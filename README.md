@@ -29,3 +29,9 @@ npm run preview
 ```
 
 iPhone では Safari で開き、「ホーム画面に追加」するとアプリのように使えます。
+
+## GitHub Pages
+
+公開URL: https://dobisuten.github.io/coc6-notebook/
+
+`main` への push で GitHub Actions がビルドし、GitHub Pages にデプロイします。
