@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "YuGothic", sans-serif;
+  --color-paper: #f4efe4;
+  --color-card: #fffdf8;
+  --color-ink: #2b2926;
+  --color-muted: #6d675f;
+  --color-line: #e4dccb;
+  --color-indigo: #3d4a7a;
+  --color-indigo-soft: #e8ebf5;
+  --color-sage: #4f6f5e;
+  --color-sage-soft: #e5efe8;
+  --color-amber: #a56b2b;
+  --color-amber-soft: #f6ead7;
+  --color-hp: #b55252;
+  --color-mp: #3d4a7a;
+  --color-san: #4f6f5e;
+  --color-danger: #9b3d3d;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  color-scheme: only light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px;
+}
+
+.app-shell {
+  width: min(430px, 100%);
+  margin: 0 auto;
+  min-height: 100dvh;
+  background:
+    radial-gradient(1200px 400px at 50% -80px, rgba(61, 74, 122, 0.08), transparent 60%),
+    var(--color-paper);
+  overflow-x: hidden;
+}
+
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(61, 50, 32, 0.05);
+}
+
+.tap {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
